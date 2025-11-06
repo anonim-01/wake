@@ -45,7 +45,7 @@ graphviz = "^0.19"
 tblib = "^1.7"
 eth-account = "^0.8"
 eth-utils = "^2.1"
-eth-abi = { version = "^4.0.0b2", allow-prereleases = true }
+eth-abi = { version = ">=4,<6", allow-prereleases = true }
 parsimonious = "^0.9"
 pycryptodome = ">=3.19.0"
 websocket-client = "^1.4"
@@ -66,7 +66,7 @@ certifi = { version = ">=2024.2.2", platform = "darwin" }
 pytest-asyncio = { version = "^0.17", optional = true }
 GitPython = { version = "^3.1.20", optional = true }
 
-black = { version = "^22", optional = true }
+black = { version = ">=22,<25", optional = true }
 mkdocs-material = { version = "^9.5.17", optional = true }
 mkdocstrings = { version = "^0.26", optional = true }
 mkdocstrings-python = { version = "^1.11", optional = true }
